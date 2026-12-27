@@ -155,7 +155,7 @@ const onHandleRegister = async (data: RegisterType) => {
             <input
               id="name"
               type="text"
-              placeholder="John Doe"
+              placeholder="His Exellency Rak"
               autoComplete="name"
               aria-invalid={!!errors.name}
               style={{
@@ -201,7 +201,7 @@ const onHandleRegister = async (data: RegisterType) => {
             <input
               id="email"
               type="email"
-              placeholder="example@gmail.com"
+              placeholder="hello@gmail.com"
               autoComplete="email"
               aria-invalid={!!errors.email}
               style={{
